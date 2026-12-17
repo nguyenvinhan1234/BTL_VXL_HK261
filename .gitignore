@@ -1,0 +1,15 @@
+# Build output (STM32CubeIDE)
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.map
+*.su
+*.list
+*.hex
+*.bin
+*.cyclo
+
+# IDE workspace
+.metadata/
